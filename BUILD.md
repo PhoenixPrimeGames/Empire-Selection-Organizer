@@ -1,0 +1,3 @@
+# Build the Windows automation package
+
+Build on Windows x64 with Python 3.14.5 and PyInstaller 6.22.3 (original tested environment). From the source package root, install PyInstaller if necessary with `python -m pip install pyinstaller==6.22.3`. Run the included Build-Release.ps1 with the automation package path. It builds setup (windowed) and organizer (console), retains the unchanged launcher, copies the template and regenerates payload hashes. To rebuild the launcher independently use `python -m PyInstaller --onefile --console --name ESO_Launcher tools/eso_launcher.py` and copy the resulting executable into tools. Regenerate hashes after any binary change. Builds are not claimed to be byte-for-byte reproducible. Test on Windows before publication.

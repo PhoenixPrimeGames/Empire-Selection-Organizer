@@ -1,0 +1,6 @@
+Empire Selection Organizer v1.0.0 - Third-party notices
+
+Original ESO automation code: MIT, Copyright (c) 2026 PhoenixPrimeGames.
+The Windows executables incorporate CPython 3.14.5, PyInstaller 6.22.3 and runtime dependencies. The setup includes Tcl/Tk 8.6.15. The inspected binaries include OpenSSL, bzip2, libmpdec, liblzma, Zstandard, zlib-related code, Microsoft Visual C++ runtime, and (setup and organizer) libffi. These components remain subject to their respective terms. See the accompanying licenses directory for collected original license texts. The MIT license does not supersede third-party terms. PyInstaller contributed hooks are build tooling; their license is included for reference.
+
+Stellaris and its original assets belong to their respective rights holders. ESO's authority textures derive from Stellaris assets and are excluded from the MIT grant. This project is unofficial and not endorsed by Paradox Interactive or Valve.

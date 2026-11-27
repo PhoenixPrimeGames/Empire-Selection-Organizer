@@ -1,0 +1,109 @@
+"===== OLIGARCHIC ====="=
+{
+	key="===== OLIGARCHIC ====="
+	ship_prefix=
+	{
+		key=" "
+		literal=yes
+	}
+	species=
+	{
+		class="ESO_SEPARATOR"
+		portrait="eso_blank_species"
+		species_name=
+		{
+			key=" "
+			literal=yes
+		}
+		species_plural=
+		{
+			key=" "
+			literal=yes
+		}
+		species_adjective=
+		{
+			key=" "
+			literal=yes
+		}
+		name_list="HUM1"
+		gender=not_set
+		trait="trait_organic"
+	}
+	name=
+	{
+		key="===== OLIGARCHIC ====="
+		literal=yes
+	}
+	adjective=
+	{
+		key=" "
+		literal=yes
+	}
+	authority="auth_eso_separator"
+	government="gov_eso_category_separator"
+	is_nomadic=no
+	planet_name=
+	{
+		key=" "
+		literal=yes
+	}
+	planet_class="pc_eso_separator"
+	ship_size="civilian_arkship_tier_1"
+	system_name=
+	{
+		key=" "
+		literal=yes
+	}
+	initializer=""
+	graphical_culture="eso_separator_01"
+	city_graphical_culture="humanoid_01"
+	empire_flag=
+	{
+		icon=
+		{
+			category="paradox"
+			file="paradox_logo.dds"
+			scenario=no
+		}
+		background=
+		{
+			category="backgrounds"
+			file="00_solid.dds"
+			scenario=no
+		}
+		colors=
+		{
+			"yellow"
+			"yellow"
+			"yellow"
+			"null"
+			"null"
+			"null"
+		}
+	}
+	ruler=
+	{
+		gender=female
+		name=
+		{
+			full_names=
+			{
+				key=" "
+				literal=yes
+			}
+			use_full_regnal_name=yes
+		}
+		portrait="eso_portrait_oligarchic"
+		texture=0
+		evolution_mask=0
+		attachment=0
+		clothes=4
+		trait="leader_trait_principled"
+		leader_class="official"
+	}
+	spawn_as_fallen=no
+	ignore_portrait_duplication=no
+	room="eso_separator_room"
+	spawn_enabled=no
+	origin="origin_eso_separator"
+}
